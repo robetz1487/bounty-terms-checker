@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bounty-terms-checker"
+version = "0.1.0"
+description = "Screen bug bounty program terms before you audit: hidden fees, deposits, credits, KYC, and closed programs."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Robetz1487" }]
+keywords = ["bug-bounty", "security-research", "kyc", "smart-contract-audit"]
+
+[project.scripts]
+bounty-terms-checker = "bounty_terms_checker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
