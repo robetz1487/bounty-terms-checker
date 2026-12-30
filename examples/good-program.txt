@@ -1,0 +1,8 @@
+Example Protocol Bug Bounty
+
+Report vulnerabilities to security@example-protocol.xyz. There is no
+submission fee and no KYC required; pseudonymous researchers are welcome.
+Rewards: Critical up to $300,000, High $100,000, Medium $10,000, Low $2,500,
+paid in USDC to your wallet. We provide safe harbour for good-faith research.
+Please read the known issues list before reporting. A proof of concept is
+required for Critical and High findings.

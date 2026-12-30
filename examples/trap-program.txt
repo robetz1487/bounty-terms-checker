@@ -1,0 +1,7 @@
+Shiny Protocol Bug Bounty on ExamplePlatform
+
+Critical rewards up to $500,000! No KYC for payouts.
+Note: identity verification required for new accounts before submitting.
+Novice researchers pay a submission fee of 100 credits per report.
+A refundable deposit of $250 is required to unlock the submission form.
+Rewards are awarded at our sole discretion on a case-by-case basis.
